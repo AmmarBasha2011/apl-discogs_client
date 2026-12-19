@@ -1,0 +1,20 @@
+{
+  "name": "discogs_client",
+  "package": "python3-discogs-client",
+  "version": "1.0.0",
+  "title": "مكتبة discogs_client للغة APL",
+  "description": "مكتبة discogs_client للغة APL. كلمات عربية للغة APL تلف حزمة discogs_client.",
+  "entry": "discogs_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python3-discogs-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "discogs_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-discogs_client"
+}
